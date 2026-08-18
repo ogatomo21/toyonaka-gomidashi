@@ -1,0 +1,34 @@
+{
+  "_comment": "アイコン画素署名 -> ごみ種別。scripts/cluster_icons.py が生成する tmp/iconsheet.png を目視して作成。未知の署名が出たらパーサは失敗する（黙って誤判定しないため）。",
+  "_categories": [
+    "burnable",
+    "nonburnable",
+    "plastic",
+    "cans",
+    "small_appliances",
+    "paper_cloth",
+    "bottles",
+    "pet_bottles"
+  ],
+  "signatures": {
+    "aedb0498c9c5": ["burnable"],
+    "4d3f7946f056": ["burnable"],
+    "d677a15a741a": ["burnable"],
+    "984ba54062c6": ["plastic"],
+    "501ab04cf5bc": ["plastic"],
+    "198a06aac9a7": ["nonburnable"],
+    "2a1965bb567f": ["nonburnable"],
+    "cb8c331681c8": ["paper_cloth"],
+    "a8dfec6a14a9": ["paper_cloth"],
+    "9ef54ae94be4": ["bottles", "cans", "small_appliances"],
+    "f3a4f139b3db": ["bottles", "cans", "small_appliances"],
+    "6b76720e2d20": ["paper_cloth", "pet_bottles"],
+    "d3de14ecd443": ["paper_cloth", "pet_bottles"],
+    "2e87173e0654": ["plastic", "nonburnable"],
+    "7c3ee3e23bd7": ["plastic", "nonburnable"],
+    "032af5a88c07": ["paper_cloth", "nonburnable"],
+    "e265ae797065": ["paper_cloth", "nonburnable"],
+    "52dbe9c97b6a": ["paper_cloth", "pet_bottles", "nonburnable"],
+    "dbf215c15fc3": ["paper_cloth", "pet_bottles", "nonburnable"]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "toyonaka-gomidashi",
+  "version": "1.0.0",
+  "description": "豊中市のごみ収集日程API (Hono / Cloudflare Workers)",
+  "license": "MIT",
+  "author": "Tomoya Ogawa",
+  "homepage": "https://toyonaka-gomi.ogtm.dev",
+  "keywords": [
+    "toyonaka",
+    "gomi",
+    "garbage-collection",
+    "hono",
+    "cloudflare-workers",
+    "ical",
+    "opendata"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "etl": "python scripts/fetch_areas.py 2026 && python scripts/fetch_pdfs.py 2026 && python scripts/parse_pdf.py --year 2026 && python scripts/validate.py 2026"
+  },
+  "dependencies": {
+    "hono": "^4.6.14"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260811.1",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "wrangler": "^4.90.0"
+  }
+}

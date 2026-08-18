@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+dist/
+
+# ETL作業用（PDF約300MB・中間生成物）。再取得可能なのでコミットしない。
+# 市の著作物であるPDFとアイコン画像を再配布しないためにも必須。
+tmp/
+
+# ローカル環境固有
+.claude/settings.local.json
+.dev.vars
+.env
+*.log
+.DS_Store
+
+# data/ は成果物（事実データのみ）なのでコミットする。src/data/ にコピーして使う。

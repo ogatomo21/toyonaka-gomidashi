@@ -1,0 +1,14 @@
+name = "toyonaka-gomidashi"
+main = "src/index.ts"
+compatibility_date = "2026-08-01"
+
+# 公開URL。ogtm.dev ゾーンが Cloudflare 上にある必要がある
+routes = [
+  { pattern = "toyonaka-gomi.ogtm.dev", custom_domain = true }
+]
+
+[observability]
+enabled = true
+
+# 収集日程は src/data/*.json を import してバンドルするため
+# KV/R2/D1 などのバインディングは不要（実行時の外部アクセスなしで応答できる）
